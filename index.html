@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى حبيبتي ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+min-height:100vh;
+background:#100711;
+color:white;
+font-family:'Cairo',sans-serif;
+overflow-x:hidden;
+}
+
+body:before{
+content:"";
+position:fixed;inset:0;
+background:
+radial-gradient(ellipse at 50% 45%,#70234255,transparent 65%),
+radial-gradient(circle at 15% 15%,#b02d6340,transparent 30%),
+linear-gradient(140deg,#100711,#210d20,#100711);
+z-index:-2;
+}
+
+.stars{position:fixed;inset:0;pointer-events:none;z-index:-1}
+.star{
+position:absolute;width:3px;height:3px;
+background:#ffd9e7;border-radius:50%;
+animation:twinkle 3s infinite alternate;
+}
+@keyframes twinkle{to{opacity:.15;transform:scale(.5)}}
+
+.container{
+min-height:100vh;display:flex;
+align-items:center;justify-content:center;
+padding:25px 16px;
+}
+
+.card{
+width:100%;max-width:480px;
+text-align:center;padding:38px 25px;
+background:linear-gradient(145deg,#ffffff10,#ffffff05);
+border:1px solid #ffffff20;
+border-radius:28px;
+box-shadow:0 20px 90px #0009,0 0 50px #a52d5430;
+backdrop-filter:blur(18px);
+}
+
+.top-label{
+font-size:11px;letter-spacing:4px;
+color:#dba4bb;margin-bottom:22px;
+}
+
+.flower{font-size:60px;margin-bottom:15px;
+filter:drop-shadow(0 0 20px #ff5a9b);
+animation:sway 3s infinite ease-in-out}
+@keyframes sway{50%{transform:rotate(8deg) scale(1.08)}}
+
+h1{
+font-family:'Amiri',serif;
+font-size:39px;color:#ffd0e0;
+font-weight:700;
+text-shadow:0 0 25px #ff579455;
+}
+
+.intro{
+color:#dcb9ca;font-size:14px;
+line-height:2;margin:15px 0 25px;
+}
+
+button{
+font-family:'Cairo',sans-serif;
+cursor:pointer;border:1px solid #ffaccb55;
+border-radius:40px;padding:13px 30px;
+background:linear-gradient(120deg,#e94b86,#a51c58);
+color:white;font-size:14px;
+box-shadow:0 8px 30px #d52e6a44;
+transition:.3s;
+}
+button:hover{transform:translateY(-3px);box-shadow:0 10px 35px #ed559b88}
+
+#letter{display:none;margin-top:28px;animation:reveal 1.5s ease}
+@keyframes reveal{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+
+.divider{
+width:65px;height:1px;
+background:linear-gradient(90deg,transparent,#ff8db8,transparent);
+margin:18px auto;
+}
+
+.letter-title{
+font-family:'Amiri',serif;
+font-size:28px;color:#ffb3d0;
+margin-bottom:17px;
+}
+
+.letter-text{
+font-family:'Amiri',serif;
+font-size:21px;line-height:2.1;
+color:#f9e5ed;text-align:center;
+}
+
+.signature{
+font-family:'Amiri',serif;
+font-size:25px;color:#ff9ec3;
+margin-top:20px;
+}
+
+#final{
+display:none;margin-top:24px;
+font-family:'Amiri',serif;
+font-size:24px;color:#ffd1e1;
+animation:reveal 1s;
+}
+
+#final span{display:block;font-size:40px;margin-top:12px}
+
+.footer{
+font-size:11px;color:#9d788b;
+margin-top:30px;
+}
+
+.heart{
+position:fixed;bottom:-30px;
+pointer-events:none;
+animation:rise linear forwards;
+z-index:-1;
+}
+@keyframes rise{
+to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+@media(max-width:400px){
+.card{padding:30px 19px}
+h1{font-size:33px}
+.letter-text{font-size:19px}
+}
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+
+<main class="container">
+<div class="card">
+
+<div class="top-label">A LITTLE MESSAGE FOR YOU</div>
+
+<div class="flower">🌹</div>
+
+<h1>إلى أجمل ما في أيامي</h1>
+
+<div class="divider"></div>
+
+<p class="intro">
+بعض الكلمات لا تُقال بسهولة،<br>
+لكنها تستحق أن تصل إلى القلب...
+</p>
+
+<button id="open" onclick="openLetter()">
+افتحي رسالتكِ ♡
+</button>
+
+<div id="letter">
+
+<div class="letter-title">عزيزتي، ❤️</div>
+<div class="divider"></div>
+
+<p class="letter-text">
+لا أعرف من أين أبدأ، فكل الكلمات تبدو صغيرة أمام ما أشعر به تجاهكِ.
+
+<br><br>
+
+أحب تفاصيلكِ الصغيرة، ضحكتكِ التي تجعل يومي أجمل، وطريقتكِ التي تجعلني أبتسم دون سبب.
+
+<br><br>
+
+ربما لا أستطيع أن أقدم لكِ العالم كله، لكنني أتمنى أن أجعل عالمكِ أكثر جمالاً.
+
+<br><br>
+
+أريد أن أكون الشخص الذي تجدين معه الأمان، والراحة، والابتسامة التي لا تغيب.
+
+<br><br>
+
+وجودكِ ليس أمراً عادياً بالنسبة لي، بل هو أجمل صدفة حدثت في حياتي.
+
+</p>
+
+<div class="divider"></div>
+
+<div class="signature">أحبكِ أكثر مما تستطيع الكلمات وصفه ❤️</div>
+
+<button onclick="showFinal()">هناك شيء آخر... ✨</button>
+
+<div id="final">
+أنتِ أجمل فصول حكايتي.
+<span>💗</span>
+</div>
+
+</div>
+
+<div class="footer">كُتبت هذه الكلمات من القلب، لأجلكِ وحدكِ ♡</div>
+
+</div>
+</main>
+
+<script>
+const stars=document.getElementById('stars');
+
+for(let i=0;i<65;i++){
+const s=document.createElement('div');
+s.className='star';
+s.style.left=Math.random()*100+'%';
+s.style.top=Math.random()*100+'%';
+s.style.animationDelay=Math.random()*3+'s';
+s.style.opacity=Math.random();
+stars.appendChild(s);
+}
+
+function openLetter(){
+document.getElementById('letter').style.display='block';
+document.getElementById('open').style.display='none';
+for(let i=0;i<15;i++)createHeart();
+}
+
+function showFinal(){
+document.getElementById('final').style.display='block';
+for(let i=0;i<35;i++)createHeart();
+}
+
+function createHeart(){
+const h=document.createElement('div');
+h.className='heart';
+h.textContent=['♡','♥','🌹','💕'][Math.floor(Math.random()*4)];
+h.style.left=Math.random()*100+'vw';
+h.style.fontSize=(15+Math.random()*20)+'px';
+h.style.animationDuration=(5+Math.random()*6)+'s';
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),11000);
+}
+
+setInterval(createHeart,850);
+</script>
+
+</body>
+</html>
